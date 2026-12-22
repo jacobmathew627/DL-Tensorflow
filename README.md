@@ -1,109 +1,96 @@
 # Deep Learning with TensorFlow
 
-A hands-on learning repository documenting my journey into **Deep Learning and Neural Networks using TensorFlow and Python**.
+A hands-on learning repository documenting practical work with **Deep Learning, neural networks, TensorFlow, and Keras**.
 
-This repository contains learning materials, practical implementations, and experiments focused on understanding deep learning concepts and applying them through code.
+The repository contains small experiments and implementations covering tensor operations, model building, training, evaluation, and neural-network architectures.
 
-## 🎯 Objectives
-
-- Understand the fundamentals of deep learning.
-- Learn how artificial neural networks work.
-- Explore TensorFlow and its high-level Keras API.
-- Implement and experiment with different neural network architectures.
-- Develop practical experience with model training, evaluation, and optimization.
-
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 DL-Tensorflow/
-│
 ├── Tensorflow_Learning/
-│   └── Learning materials and implementations
-│
-├── Tensorflow_Experiments/
-│   └── Practical experiments with TensorFlow
-│
-└── .gitignore
+│   ├── tens_metrics.py       # Classification metrics and confusion matrix
+│   ├── tens_callbacks.py     # Early stopping in a regression example
+│   └── ...                   # Tensor, gradient, model, CNN and data examples
+└── Tensorflow_Experiments/
+    └── ...                   # CIFAR-10, IMDB and model experiments
 ```
 
-## 🛠️ Technologies
+## Learning Examples
 
-- **Python** – Primary programming language
-- **TensorFlow** – Deep learning framework
-- **Keras** – High-level API for building and training neural networks
-- **NumPy** – Numerical computing and data manipulation
-- **Jupyter Notebook** – Interactive experimentation
+| File | Concept |
+|---|---|
+| `Tensorflow_Learning/tens_metrics.py` | Binary accuracy, precision, recall, and confusion matrix |
+| `Tensorflow_Learning/tens_callbacks.py` | Training callbacks and early stopping with restored best weights |
+| `Tensorflow_Learning/tens_minibatchgd.py` | Mini-batch gradient descent with `GradientTape` |
+| `Tensorflow_Learning/tens_dropout.py` | Dropout behavior during training and inference |
+| `Tensorflow_Experiments/cifar10.py` | CNN image classification using CIFAR-10 |
+| `Tensorflow_Experiments/comp_imdb.py` | LSTM and GRU sentiment-model comparison |
 
-## 🚀 Getting Started
+## Technologies
+
+- Python
+- TensorFlow and Keras
+- NumPy
+- Matplotlib
+- Jupyter Notebook
+
+## Getting Started
 
 ### 1. Clone the repository
 
 ```bash
 git clone https://github.com/jacobmathew627/DL-Tensorflow.git
-```
-
-### 2. Navigate to the project
-
-```bash
 cd DL-Tensorflow
 ```
 
-### 3. Create a virtual environment
+### 2. Create and activate a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate it:
-
-**Windows:**
-```bash
-venv\Scripts\activate
+**Windows PowerShell**
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
-**Linux/macOS:**
+**Linux / macOS**
 ```bash
 source venv/bin/activate
 ```
 
-### 4. Install dependencies
+### 3. Install dependencies
 
 ```bash
 pip install tensorflow numpy matplotlib pandas jupyter
 ```
 
-### 5. Start Jupyter Notebook
+### 4. Run an example
+
+From the repository root:
 
 ```bash
-jupyter notebook
+python Tensorflow_Learning/tens_metrics.py
+python Tensorflow_Learning/tens_callbacks.py
 ```
 
-## 📚 Learning Approach
+Some experiments download datasets through Keras when first executed, so an internet connection may be required.
+
+## Learning Approach
 
 The repository follows a practical, experiment-driven approach:
 
-1. Learn the underlying concepts.
-2. Implement them using TensorFlow.
-3. Experiment with different configurations.
-4. Observe model behavior and training results.
-5. Improve understanding through hands-on practice.
+1. Understand a concept.
+2. Implement it with TensorFlow.
+3. Run the example and inspect the output.
+4. Experiment with model or training settings.
+5. Record observations and improve the implementation.
 
-## 🌱 Future Improvements
-
-- Explore different neural network architectures.
-- Implement classification and regression models.
-- Experiment with CNNs and image classification.
-- Explore model evaluation and optimization techniques.
-- Build end-to-end deep learning projects.
-
-## 👨‍💻 Author
+## Author
 
 **Jacob Mathew**
 
-B.Tech – Computer Science and Engineering (Artificial Intelligence)
+B.Tech — Computer Science and Engineering (Artificial Intelligence)
 
 [GitHub](https://github.com/jacobmathew627)
-
----
-
-*Learning, experimenting, and building with Deep Learning and TensorFlow.*
